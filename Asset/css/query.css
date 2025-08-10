@@ -1,0 +1,9 @@
+@import url(style.css);
+
+@media (max-width: 600px)
+{
+    /* .admin-panel {
+        grid-template-areas: 
+        "main main main main main main sidebar sidebar";
+    } */
+}

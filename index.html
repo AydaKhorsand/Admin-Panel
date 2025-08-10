@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="Asset/image/logo-icon.png">
+    <script src="https://kit.fontawesome.com/15078a16c3.js"
+      crossorigin="anonymous"></script>
+    <title>پنل مدیریت مشتری‌ها</title>
+    <link href="Asset/css/css/fontawesome.css" rel="stylesheet" />
+    <link href="Asset/css/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="src/output.css">
+  </head>
+  <body>
+    <main>
+      <!-- Header -->
+      <section class="sticky top-0 w-full bg-primary">
+        <div class="container my-0 mx-auto p-3 flex justify-between">
+          <div class>
+            <input type="search" placeholder="Type ..."
+              class="border-2 mt-2 border-[#dc5456] bg-amber-100 rounded-2xl focus:outline-0 py-1 px-2">
+          </div>
+          <div class="flex gap-10 items-center">
+            <div>
+              <span
+                class="bg-[#dc5456] p-1 absolute top-1 rounded-full">8</span>
+              <i class="fa-regular fa-bell text-2xl text-clr"></i>
+            </div>
+            <div>
+              <span
+                class="bg-[#dc5456] p-1 absolute top-1 rounded-full">3</span>
+              <i class="fa-regular fa-message text-2xl text-clr"></i>
+            </div>
+            <div class="flex">
+              <div class="mr-4">
+                <h3 class="font-bold text-right text-clr">Ayda</h3>
+                <h4 class="text-clr">available</h4>
+              </div>
+              <img src="Asset/image/user.jpg" alt="user profile"
+                class="rounded-full w-15">
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="flex">
+        <!-- Sidebar Menu -->
+        <section
+          class="fixed left-0 top-21.3 float-left bg-white w-60 h-screen flex flex-col items-center overflow-auto">
+          <div
+            class="p-2 mb-4 bg-white shadow-2xs shadow-blue-300 w-full flex flex-col items-center">
+            <div class="p-1.5 border-[#313844] border-1 rounded-full">
+              <img src="Asset/image/user.jpg" alt="user profile"
+                class="rounded-full w-18">
+            </div>
+            <div>
+              <h2 class="text-black">Ayda Khorsand</h2>
+              <h4 class="text-center text-[#313844] text-sm">Admin</h4>
+            </div>
+            <div class="mt-4 flex gap-1.5">
+              <div>
+                <a href="javascript:void(0)" onclick="OnSettingBtnClick()"><i
+                    class="fa-solid fa-gear"></i></a>
+                <ul id="Setting-Menu"
+                  class="bg-secondary py-4 rounded-sm absolute right-10">
+                  <a href="#" class><li
+                      class="py-1 px-5.5 hover:bg-slate-500"><i
+                        class="fas fa-user text-white mr-1.5"></i><span>My
+                        Account</span></li></a>
+                  <a href="#" class><li
+                      class="py-1 px-5.5 hover:bg-slate-500"><i
+                        class="fas fa-gear text-white mr-1.5"></i><span>Settings</span></li></a>
+                  <a href="#" class><li
+                      class="py-1 px-5.5 hover:bg-slate-500"><i
+                        class="fas fa-lock text-white mr-1.5"></i><span>Lock
+                        Screen</span></li></a>
+                </ul>
+              </div>
+              <div>
+                <a href="javascript:void(0)" onclick="OnPowerBtnClick()"><i
+                    class="fa-solid fa-power-off"></i></a>
+                <ul id="Power-Menu"
+                  class="bg-secondary py-4 rounded-sm absolute right-9">
+                  <a href="#" class><li
+                      class="py-1 px-5.5 hover:bg-slate-500"><i
+                        class="fas fa-info text-white mr-1.5"></i><span>Change
+                        Info</span></li></a>
+                  <a href="#" class><li
+                      class="py-1 px-5.5 hover:bg-slate-500"><i
+                        class="fa-solid fa-power-off text-white mr-1.5"></i><span>Logout</span></li></a>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="w-full px-4">
+            <ul>
+              <h3 class="mt-2">Navigation</h3>
+              <li class="p-3"><i class="fa-solid fa-inbox text-[#844397]"></i><a
+                  href="javascript:void(0)">
+                  Email</a>
+                <span
+                  class="bg-[#10c469] p-2 rounded-3xl ml-[40%] font-thin text-xs">+9</span></li>
+              <h3 class="mt-2">Apps</h3>
+              <li class="p-3"><i
+                  class="fa-solid fa-comments text-[#188ae2]"></i><a
+                  href="javascript:void(0)">
+                  Chat</a></li>
+              <li class="p-3"><i
+                  class="fa-solid fa-clipboard-list text-[#dc5456]"></i><a
+                  href="javascript:void(0)">
+                  Tasks</a></li>
+              <li class="p-3"><i
+                  class="fa-solid fa-calendar text-[#10c469]"></i><a
+                  href="javascript:void(0)">
+                  Events</a></li>
+              <li class="p-3"><i
+                  class="fa-solid fa-address-book text-[#f9c851]"></i><a
+                  href="javascript:void(0)">
+                  Team</a></li>
+              <li class="p-3"><i class="fa-solid fa-ghost text-[#844397]"></i><a
+                  href="javascript:void(0)">
+                  Widget</a></li>
+              <h3 class="mt-2">Custom</h3>
+              <li class="p-3"><i
+                  class="fa-solid fa-triangle-exclamation text-[#f68744]"></i><a
+                  href="javascript:void(0)">
+                  Alerts</a></li>
+              <h3 class="mt-2">Components</h3>
+              <li class="p-3"><i
+                  class="fa-solid fa-timeline text-[#223a64]"></i><a
+                  href="javascript:void(0)">
+                  Time Line</a></li>
+              <li class="p-3"><i class="fa-solid fa-chart-line"></i><a
+                  href="javascript:void(0)">
+                  Charts</a></li>
+              <li class="p-3"><i class="fa-solid fa-headset"></i><a
+                  href="javascript:void(0)">
+                  Support</a></li>
+            </ul>
+          </div>
+        </section>
+        <!-- Contnents -->
+        <section class="w-full ml-60 float-right">
+          <div class="p-3">
+            <!-- Data -->
+            <div class="mb-3 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+              <section class="bg-secondary m-1 p-5">
+                <div class="flex justify-between items-center mb-11">
+                  <h3 class="font-bold">Total Revenue</h3>
+                  <div>
+                    <a href="#"><i class="fa-solid fa-ellipsis-vertical text-clr left-1.5"></i></a>
+                    <ul class="bg-primary py-4 rounded-sm absolute">
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>My
+                            Account</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Settings</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Lock
+                            Screen</span></li></a>
+                    </ul>
+                  </div>
+                </div>
+                <div class="flex justify-between items-center">
+                  <div>
+                    <div
+                      class="border-[#dc5456] border-[13px] py-9 px-10 rounded-full text-clr">
+                      58
+                    </div>
+                  </div>
+                  <div class="flex flex-col">
+                    <span class="text-3xl text-right">256</span>
+                    <span class="text-xs">Revenue today</span>
+                  </div>
+                </div>
+              </section>
+              <section class="bg-secondary m-1 p-5">
+                <div class="flex justify-between items-center mb-14">
+                  <h3 class="font-bold">Total Revenue</h3>
+                  <i class="fa-solid fa-ellipsis-vertical text-clr"></i>
+                </div>
+                <div class="flex justify-between">
+                  <div>
+                    <span
+                      class="bg-[#ff8acc] text-amber-50 py-1 px-2 rounded-full text-[12px]">
+                      32% <i class="fa-solid fa-arrow-trend-up"></i>
+                    </span>
+                  </div>
+                  <div class="flex flex-col mb-6">
+                    <span class="text-right text-3xl">8451</span>
+                    <span class="text-xs">Revenue today</span>
+                  </div>
+                </div>
+                <div>
+                  <progress value="80"></progress>
+                </div>
+              </section>
+              <section class="bg-secondary m-1 p-5">
+                <div class="flex justify-between items-center mb-11">
+                  <h3 class="font-bold">Total Revenue</h3>
+                  <i class="fa-solid fa-ellipsis-vertical text-clr"></i>
+                </div>
+                <div class="flex justify-between items-center">
+                  <div>
+                    <div
+                      class="border-[#e9b151] border-[13px] py-9 px-10 rounded-full text-clr">
+                      58
+                    </div>
+                  </div>
+                  <div class="flex flex-col">
+                    <span class="text-3xl text-right">256</span>
+                    <span class="text-xs">Revenue today</span>
+                  </div>
+                </div>
+              </section>
+              <section class="bg-secondary m-1 p-5">
+                <div class="flex justify-between items-center mb-14">
+                  <h3 class="font-bold">Total Revenue</h3>
+                  <i class="fa-solid fa-ellipsis-vertical text-clr"></i>
+                </div>
+                <div class="flex justify-between">
+                  <div>
+                    <span
+                      class="bg-[#10c469] text-amber-50 py-1 px-2 rounded-full text-[12px]">
+                      32% <i class="fa-solid fa-arrow-trend-up"></i>
+                    </span>
+                  </div>
+                  <div class="flex flex-col mb-6">
+                    <span class="text-right text-3xl">8451</span>
+                    <span class="text-xs">Revenue today</span>
+                  </div>
+                </div>
+                <div>
+                  <progress class="bg-[#10c469]" value="80"></progress>
+                </div>
+              </section>
+            </div>
+            <!-- Charts -->
+            <div class="mb-3 grid grid-cols-1 lg:grid-cols-3">
+              <section class="bg-secondary m-1 p-5 flex justify-center">
+                <div class="w-60">
+                  <canvas id="CirChart"></canvas>
+                </div>
+              </section>
+              <section
+                class="bg-secondary m-1 p-4 flex items-center justify-center">
+                <div class="w-full flex justify-center">
+                  <canvas id="BarChart"></canvas>
+                </div>
+              </section>
+              <section
+                class="bg-secondary m-1 p-3 flex items-center justify-center">
+                <div class="w-full flex justify-center">
+                  <canvas id="LineChart"></canvas>
+                </div>
+              </section>
+            </div>
+            <!-- Team -->
+            <div class="mb-3 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+              <section class="bg-secondary m-1 p-5 flex">
+                <div class="mr-3 w-20">
+                  <img src="Asset/image/user.jpg" alt="team profile"
+                    class="rounded-full">
+                </div>
+                <div class="flex flex-col justify-center gap-1">
+                  <h4 class="font-bold">Chadengle</h4>
+                  <p class="text-xs">codertheme@gmail.com</p>
+                  <span
+                    class="text-sm font-semibold text-[#188ae2]">Admin</span>
+                </div>
+              </section>
+              <section class="bg-secondary m-1 p-5 flex">
+                <div class="mr-3 w-20">
+                  <img src="Asset/image/user4.jpg" alt="team profile"
+                    class="rounded-full">
+                </div>
+                <div class="flex flex-col justify-center gap-1">
+                  <h4 class="font-bold">Michael Zenaty</h4>
+                  <p class="text-xs">codertheme@gmail.com</p>
+                  <span
+                    class="text-sm font-semibold text-[#10c469]">Developer</span>
+                </div>
+              </section>
+              <section class="bg-secondary m-1 p-5 flex">
+                <div class="mr-3 w-20">
+                  <img src="Asset/image/user3.jpg" alt="team profile"
+                    class="rounded-full">
+                </div>
+                <div class="flex flex-col justify-center gap-1">
+                  <h4 class="font-bold">Stillnotdavid</h4>
+                  <p class="text-xs">codertheme@gmail.com</p>
+                  <span
+                    class="text-sm font-semibold text-[#dc5456]">Designer</span>
+                </div>
+              </section>
+              <section class="bg-secondary m-1 p-5 flex">
+                <div class="mr-3 w-20">
+                  <img src="Asset/image/user2.jpg" alt="team profile"
+                    class="rounded-full">
+                </div>
+                <div class="flex flex-col justify-center gap-1">
+                  <h4 class="font-bold">Tomaslau</h4>
+                  <p class="text-xs">codertheme@gmail.com</p>
+                  <span
+                    class="text-sm font-semibold text-[#f9c851]">Team
+                    Manager</span>
+                </div>
+              </section>
+            </div>
+            <!-- Projects -->
+            <div class="mb-3 grid grid-cols-1 lg:grid-cols-2">
+              <section class="bg-secondary m-1">
+                <div class="flex justify-between items-center p-5">
+                  <h3 class="font-bold">Inbox</h3>
+                  <a href="javascript:void(0)"><i
+                      class="fa-solid fa-ellipsis-vertical text-clr"></i></a>
+                </div>
+                <div class="p-5">
+                  <!-- Person -->
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex items-center">
+                      <div class="w-12 mr-3">
+                        <img src="Asset/image/user2.jpg" alt="team profile"
+                          class="rounded-full">
+                      </div>
+                      <div>
+                        <h3>Chadengle</h3>
+                        <p class="text-sm p-clr">Hey! there I'm
+                          available...</p>
+                      </div>
+                    </div>
+                    <div class="self-start">
+                      <span class="text-sm  p-clr">13:40 AM</span>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex items-center">
+                      <div class="w-12 mr-3">
+                        <img src="Asset/image/user.jpg" alt="team profile"
+                          class="rounded-full">
+                      </div>
+                      <div>
+                        <h3>Chadengle</h3>
+                        <p class="text-sm  p-clr">Hey! there I'm
+                          available...</p>
+                      </div>
+                    </div>
+                    <div class="self-start">
+                      <span class="text-sm  p-clr">13:40 AM</span>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex items-center">
+                      <div class="w-12 mr-3">
+                        <img src="Asset/image/user5.jpg" alt="team profile"
+                          class="rounded-full">
+                      </div>
+                      <div>
+                        <h3>Chadengle</h3>
+                        <p class="text-sm  p-clr">Hey! there I'm
+                          available...</p>
+                      </div>
+                    </div>
+                    <div class="self-start">
+                      <span class="text-sm  p-clr">13:40 AM</span>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex items-center">
+                      <div class="w-12 mr-3">
+                        <img src="Asset/image/user4.jpg" alt="team profile"
+                          class="rounded-full">
+                      </div>
+                      <div>
+                        <h3>Chadengle</h3>
+                        <p class="text-sm  p-clr">Hey! there I'm
+                          available...</p>
+                      </div>
+                    </div>
+                    <div class="self-start">
+                      <span class="text-sm  p-clr">13:40 AM</span>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex items-center">
+                      <div class="w-12 mr-3">
+                        <img src="Asset/image/user3.jpg" alt="team profile"
+                          class="rounded-full">
+                      </div>
+                      <div>
+                        <h3>Chadengle</h3>
+                        <p class="text-sm  p-clr">Hey! there I'm
+                          available...</p>
+                      </div>
+                    </div>
+                    <div class="self-start">
+                      <span class="text-sm  p-clr">13:40 AM</span>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <section class="bg-secondary m-1">
+                <div class="flex justify-between items-center p-5">
+                  <h3 class="font-bold">Latest Projects</h3>
+                  <a href="javascript:void(0)"><i
+                      class="fa-solid fa-ellipsis-vertical text-clr"></i></a>
+                </div>
+                <div class="p-5 overflow-auto">
+                  <table class="w-full">
+                    <div>
+                      <thead>
+                        <tr class="border-b-1 border-[#919ea5]">
+                          <th class="p-2 tracking-wide text-left">#</th>
+                          <th class="p-2 tracking-wide text-left">Project Name</th>
+                          <th class="p-2 tracking-wide text-left">Start Date</th>
+                          <th class="p-2 tracking-wide text-left">Due Date</th>
+                          <th class="p-2 tracking-wide text-left">Status</th>
+                          <th class="p-2 tracking-wide text-left">Assign</th>
+                        </tr>
+                      </thead>
+                    </div>
+                    <tbody>
+                      <tr>
+                        <td class="p-2 text-sm">1</td>
+                        <td class="p-2 text-sm">Admin v1</td>
+                        <td class="p-2 text-sm">01/01/2017</td>
+                        <td class="p-2 text-sm">26/04/2017</td>
+                        <td
+                          class="text-[11px] text-center bg-[#10c469] text-clr rounded-full w-4 p-2">Released</td>
+                        <td class="p-2 text-sm">Coderthemes</td>
+                      </tr>
+                      <tr>
+                        <td class="p-2 text-sm">2</td>
+                        <td class="p-2 text-sm">Frontend v1</td>
+                        <td class="p-2 text-sm">01/01/2017</td>
+                        <td class="p-2 text-sm">26/04/2017</td>
+                        <td
+                          class="text-[11px] text-center bg-[#10c469] text-clr rounded-full w-4 p-2">Released</td>
+                        <td class="p-2 text-sm">Adminto admin</td>
+                      </tr>
+                      <tr>
+                        <td class="p-2 text-sm">3</td>
+                        <td class="p-2 text-sm">Admin v1</td>
+                        <td class="p-2 text-sm">01/01/2017</td>
+                        <td class="p-2 text-sm">26/04/2017</td>
+                        <td
+                          class="text-[11px] text-center bg-[#f9c851] text-clr rounded-full w-4 p-2">Pending</td>
+                        <td class="p-2 text-sm">Adminto admin</td>
+                      </tr>
+                      <tr>
+                        <td class="p-2 text-sm">4</td>
+                        <td class="p-2 text-sm">Admin v1</td>
+                        <td class="p-2 text-sm">01/01/2017</td>
+                        <td class="p-2 text-sm">26/04/2017</td>
+                        <td
+                          class="text-[11px] text-center bg-[#188ae2] text-clr rounded-full w-4 p-2">Work
+                          in Progress</td>
+                        <td class="p-2 text-sm">Adminto admin</td>
+                      </tr>
+                      <tr>
+                        <td class="p-2 text-sm">5</td>
+                        <td class="p-2 text-sm">Admin v1</td>
+                        <td class="p-2 text-sm">01/01/2017</td>
+                        <td class="p-2 text-sm">26/04/2017</td>
+                        <td
+                          class="text-[11px] text-center bg-[#ff8acc] text-clr rounded-full w-4 p-2">Coming
+                          soon</td>
+                        <td class="p-2 text-sm">Adminto admin</td>
+                      </tr>
+                      <tr>
+                        <td class="p-2 text-sm">6</td>
+                        <td class="p-2 text-sm">Admin v1</td>
+                        <td class="p-2 text-sm">01/01/2017</td>
+                        <td class="p-2 text-sm">26/04/2017</td>
+                        <td
+                          class="text-[11px] text-center bg-[#ff8acc] text-clr rounded-full w-4 p-2">Coming
+                          soon</td>
+                        <td class="p-2 text-sm">Coderthemes</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="Asset/js/jquery-3.7.1.min.js"></script>
+    <script src="Asset/js/query.js"></script>
+    <!-- <script>
+      $(document).ready(function ()
+    {
+      
+    })
+    </script> -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="Asset/js/charts.js"></script>
+  </body>
+</html>
+<!-- #188ae2ابی
+#10c469سبز
+#ff8accصورتی
+#dc5456قرمز
+#f9c851زرد -->
