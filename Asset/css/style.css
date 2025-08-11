@@ -1,0 +1,12 @@
+.triangle {
+	background-color: #dc5456;
+	width: 30px;
+	height: 20px;
+	/* z-index: 99; */
+	float: right;
+	top: 2px;
+	clip-path: polygon(0% 100%, 50% 0%, 100% 100%);
+	position: absolute;
+	right: 19px;
+	top: -15px;
+}

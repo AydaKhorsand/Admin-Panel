@@ -10,26 +10,216 @@
     <link href="Asset/css/css/fontawesome.css" rel="stylesheet" />
     <link href="Asset/css/css/all.min.css" rel="stylesheet" />
     <link rel="stylesheet" href="src/output.css">
+    <link rel="stylesheet" href="Asset/css/style.css">
   </head>
   <body>
     <main>
       <!-- Header -->
       <section class="sticky top-0 w-full bg-primary">
         <div class="container my-0 mx-auto p-3 flex justify-between">
-          <div class>
+          <div>
             <input type="search" placeholder="Type ..."
-              class="border-2 mt-2 border-[#dc5456] bg-amber-100 rounded-2xl focus:outline-0 py-1 px-2">
+              class="mt-3 shadow-inner shadow-gray-500 bg-gray-300 rounded-2xl focus:outline-0 py-1 px-5">
           </div>
           <div class="flex gap-10 items-center">
-            <div>
+            <div> <!-- Notification -->
               <span
                 class="bg-[#dc5456] p-1 absolute top-1 rounded-full">8</span>
-              <i class="fa-regular fa-bell text-2xl text-clr"></i>
+              <a href="javascript:void(0)" onclick="OnFadeBtnClick('#notif-btn')" class="my-btn"><i class="fa-regular fa-bell text-2xl text-clr"></i></a>
+              <div id="notif-btn"
+                class="hidden visible-element rounded-3xl shadow-amber-50 shadow-sm absolute right-60 top-20 bg-secondary">
+                <div class="triangle"></div>
+                <div class="py-3 px-5 bg-[#dc5456] text-clr rounded-t-3xl">
+                  <div class="flex justify-between">
+                    <span class="font-bold">3 New</span>
+                    <a href="#" class="hover:underline">Clear All</a> <!--for madule-->
+                  </div>
+                </div>
+                <div class="p-3">
+                  <div>
+                    <ul>
+                      <li>
+                        <div class="flex items-center justify-between mb-5">
+                          <div class="flex items-center">
+                            <div class="w-9 mr-3">
+                              <div class="rounded-full text-center py-2 bg-blue-200">
+                                <i class="fas fa-user text-blue-600"></i>
+                              </div>
+                            </div>
+                            <div>
+                              <h4 class="text-sm">New Customers</h4>
+                              <p class="text-sm p-clr">5 New Registered.</p>
+                            </div>
+                          </div>
+                          <div class="self-start">
+                            <span class="text-sm  p-clr">14 sec ago</span>
+                          </div>
+                        </div>
+                      
+                      </li>
+                      
+                      <li>
+                        <div class="flex items-center justify-between mb-5">
+                          <div class="flex items-center">
+                            <div class="w-9 mr-3">
+                              <div class="rounded-full text-center py-2 bg-amber-200">
+                                <i class="fas fa-user text-amber-600"></i>
+                              </div>
+                            </div>
+                            <div>
+                              <h4 class="text-sm">New Orders</h4>
+                              <p class="text-sm p-clr">You Have Recived New Orders.</p>
+                            </div>
+                          </div>
+                          <div class="self-start">
+                            <span class="text-sm  p-clr">2 min ago</span>
+                          </div>
+                        </div>
+                      </li>
+                      
+                      <li>
+                        <div class="flex items-center justify-between mb-5">
+                          <div class="flex items-center">
+                            <div class="w-9 mr-3">
+                              <div class="rounded-full text-center py-2 bg-emerald-200">
+                                <i class="fas fa-user text-emerald-600"></i>
+                              </div>
+                            </div>
+                            <div>
+                              <h4 class="text-sm">Sale Products</h4>
+                              <p class="text-sm p-clr">12 Products Saled Last Day.</p>
+                            </div>
+                          </div>
+                          <div class="self-start">
+                            <span class="text-sm  p-clr">yesterday</span>
+                          </div>
+                        </div>
+                      </li>
+
+                      <li>
+                        <div class="flex items-center justify-between mb-5">
+                          <div class="flex items-center">
+                            <div class="w-9 mr-3">
+                              <div class="rounded-full text-center py-2 bg-fuchsia-200">
+                                <i class="fas fa-user text-fuchsia-600"></i>
+                              </div>
+                            </div>
+                            <div>
+                              <h4 class="text-sm">Sale Products</h4>
+                              <p class="text-sm p-clr">12 Products Saled Last Day.</p>
+                            </div>
+                          </div>
+                          <div class="self-start">
+                            <span class="text-sm  p-clr">yesterday</span>
+                          </div>
+                        </div>
+                      </li>
+
+                      <li>
+                        <div class="flex items-center justify-between mb-5">
+                          <div class="flex items-center">
+                            <div class="w-9 mr-3">
+                              <div class="rounded-full text-center py-2 bg-red-200">
+                                <i class="fas fa-user text-red-600"></i>
+                              </div>
+                            </div>
+                            <div>
+                              <h4 class="text-sm">Sale Products</h4>
+                              <p class="text-sm p-clr">12 Products Saled Last Day.</p>
+                            </div>
+                          </div>
+                          <div class="self-start">
+                            <span class="text-sm  p-clr">yesterday</span>
+                          </div>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="text-center">
+                    <span><a href="#">View All Messages &rarr;</a></span>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div>
+            <div> <!-- Message -->
               <span
                 class="bg-[#dc5456] p-1 absolute top-1 rounded-full">3</span>
-              <i class="fa-regular fa-message text-2xl text-clr"></i>
+              <a href="javascript:void(0)" onclick="OnFadeBtnClick('#msg-btn')" class="my-btn"><i class="fa-regular fa-message text-2xl text-clr"></i></a>
+              <div id="msg-btn"
+                class="hidden visible-element rounded-3xl shadow-amber-50 shadow-sm absolute right-44 top-20 bg-secondary">
+                <div class="triangle"></div>
+                <div class="py-3 px-5 bg-[#dc5456] text-clr rounded-t-3xl">
+                  <div class="flex justify-between">
+                    <span class="font-bold">3 New</span>
+                    <a href="#" class="hover:underline">Clear All</a> <!--for madule-->
+                  </div>
+                </div>
+                <div class="p-3">
+                  <div>
+                    <ul>
+                      <li>
+                        <div class="flex items-center justify-between mb-5">
+                          <div class="flex items-center">
+                            <div class="w-9 mr-3">
+                              <img src="Asset/image/user2.jpg"
+                                alt="team profile"
+                                class="rounded-full">
+                            </div>
+                            <div>
+                              <h4>Chadengle</h4>
+                              <p class="text-sm p-clr">Hey! there I'm
+                                available...</p>
+                            </div>
+                          </div>
+                          <div class="self-start">
+                            <span class="text-sm  p-clr">13:40 AM</span>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div class="flex items-center justify-between mb-5">
+                          <div class="flex items-center">
+                            <div class="w-9 mr-3">
+                              <img src="Asset/image/user.jpg" alt="team profile"
+                                class="rounded-full">
+                            </div>
+                            <div>
+                              <h4>Chadengle</h4>
+                              <p class="text-sm  p-clr">Hey! there I'm
+                                available...</p>
+                            </div>
+                          </div>
+                          <div class="self-start">
+                            <span class="text-sm  p-clr">13:40 AM</span>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div class="flex items-center justify-between mb-5">
+                          <div class="flex items-center">
+                            <div class="w-9 mr-3">
+                              <img src="Asset/image/user5.jpg"
+                                alt="team profile"
+                                class="rounded-full">
+                            </div>
+                            <div>
+                              <h4>Chadengle</h4>
+                              <p class="text-sm  p-clr">Hey! there I'm
+                                available...</p>
+                            </div>
+                          </div>
+                          <div class="self-start">
+                            <span class="text-sm  p-clr">13:40 AM</span>
+                          </div>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="text-center">
+                    <span><a href="#">View All Messages </a></span>
+                  </div>
+                </div>
+              </div>
             </div>
             <div class="flex">
               <div class="mr-4">
@@ -44,7 +234,7 @@
       </section>
       <section class="flex">
         <!-- Sidebar Menu -->
-        <section
+        <section id="sidebar-scroll"
           class="fixed left-0 top-21.3 float-left bg-white w-60 h-screen flex flex-col items-center overflow-auto">
           <div
             class="p-2 mb-4 bg-white shadow-2xs shadow-blue-300 w-full flex flex-col items-center">
@@ -58,10 +248,11 @@
             </div>
             <div class="mt-4 flex gap-1.5">
               <div>
-                <a href="javascript:void(0)" onclick="OnSettingBtnClick()"><i
+                <a href="javascript:void(0)" class="my-btn"
+                  onclick="OnSlideBtnClick('#Setting-Menu')"><i
                     class="fa-solid fa-gear"></i></a>
                 <ul id="Setting-Menu"
-                  class="bg-secondary py-4 rounded-sm absolute right-10">
+                  class="visible-element bg-secondary hidden py-4 rounded-sm absolute right-10">
                   <a href="#" class><li
                       class="py-1 px-5.5 hover:bg-slate-500"><i
                         class="fas fa-user text-white mr-1.5"></i><span>My
@@ -76,10 +267,11 @@
                 </ul>
               </div>
               <div>
-                <a href="javascript:void(0)" onclick="OnPowerBtnClick()"><i
+                <a href="javascript:void(0)" class="my-btn"
+                  onclick="OnSlideBtnClick('#Power-Menu')"><i
                     class="fa-solid fa-power-off"></i></a>
                 <ul id="Power-Menu"
-                  class="bg-secondary py-4 rounded-sm absolute right-9">
+                  class="hidden visible-element bg-secondary py-4 rounded-sm absolute right-9">
                   <a href="#" class><li
                       class="py-1 px-5.5 hover:bg-slate-500"><i
                         class="fas fa-info text-white mr-1.5"></i><span>Change
@@ -146,9 +338,12 @@
               <section class="bg-secondary m-1 p-5">
                 <div class="flex justify-between items-center mb-11">
                   <h3 class="font-bold">Total Revenue</h3>
-                  <div>
-                    <a href="#"><i class="fa-solid fa-ellipsis-vertical text-clr left-1.5"></i></a>
-                    <ul class="bg-primary py-4 rounded-sm absolute">
+                  <div class="flex flex-row-reverse">
+                    <a href="javascript:void(0)" class="my-btn"
+                      onclick="OpenSubmenuBtn(1)"><i
+                        class="fa-solid fa-ellipsis-vertical text-clr left-1.5"></i></a>
+                    <ul
+                      class="submenu-1 visible-element hidden bg-primary py-4 rounded-sm absolute mt-7">
                       <a href="#" class><li
                           class="py-1 px-5.5 hover:bg-slate-500"><span>My
                             Account</span></li></a>
@@ -176,7 +371,22 @@
               <section class="bg-secondary m-1 p-5">
                 <div class="flex justify-between items-center mb-14">
                   <h3 class="font-bold">Total Revenue</h3>
-                  <i class="fa-solid fa-ellipsis-vertical text-clr"></i>
+                  <div class="flex flex-row-reverse">
+                    <a href="javascript:void(0)" class="my-btn" class="my-btn"
+                      onclick="OpenSubmenuBtn(2)"><i
+                        class="fa-solid fa-ellipsis-vertical text-clr left-1.5"></i></a>
+                    <ul
+                      class="submenu-2 visible-element hidden bg-primary py-4 rounded-sm absolute mt-7">
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>My
+                            Account</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Settings</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Lock
+                            Screen</span></li></a>
+                    </ul>
+                  </div>
                 </div>
                 <div class="flex justify-between">
                   <div>
@@ -191,13 +401,28 @@
                   </div>
                 </div>
                 <div>
-                  <progress value="80"></progress>
+                  <progress id="ps1" value="80"></progress>
                 </div>
               </section>
               <section class="bg-secondary m-1 p-5">
                 <div class="flex justify-between items-center mb-11">
                   <h3 class="font-bold">Total Revenue</h3>
-                  <i class="fa-solid fa-ellipsis-vertical text-clr"></i>
+                  <div class="submenu flex flex-row-reverse">
+                    <a href="javascript:void(0)" class="my-btn"
+                      onclick="OpenSubmenuBtn(3)"><i
+                        class="fa-solid fa-ellipsis-vertical text-clr left-1.5"></i></a>
+                    <ul
+                      class="submenu-3 visible-element hidden bg-primary py-4 rounded-sm absolute mt-7">
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>My
+                            Account</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Settings</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Lock
+                            Screen</span></li></a>
+                    </ul>
+                  </div>
                 </div>
                 <div class="flex justify-between items-center">
                   <div>
@@ -215,7 +440,22 @@
               <section class="bg-secondary m-1 p-5">
                 <div class="flex justify-between items-center mb-14">
                   <h3 class="font-bold">Total Revenue</h3>
-                  <i class="fa-solid fa-ellipsis-vertical text-clr"></i>
+                  <div class="flex flex-row-reverse">
+                    <a href="javascript:void(0)" class="my-btn"
+                      onclick="OpenSubmenuBtn(4)"><i
+                        class="fa-solid fa-ellipsis-vertical text-clr left-1.5"></i></a>
+                    <ul
+                      class="submenu-4 visible-element hidden bg-primary py-4 rounded-sm absolute mt-7">
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>My
+                            Account</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Settings</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Lock
+                            Screen</span></li></a>
+                    </ul>
+                  </div>
                 </div>
                 <div class="flex justify-between">
                   <div>
@@ -230,7 +470,7 @@
                   </div>
                 </div>
                 <div>
-                  <progress class="bg-[#10c469]" value="80"></progress>
+                  <progress id="ps2" class="bg-[#10c469]" value="80"></progress>
                 </div>
               </section>
             </div>
@@ -311,8 +551,21 @@
               <section class="bg-secondary m-1">
                 <div class="flex justify-between items-center p-5">
                   <h3 class="font-bold">Inbox</h3>
-                  <a href="javascript:void(0)"><i
-                      class="fa-solid fa-ellipsis-vertical text-clr"></i></a>
+                  <div class="flex flex-row-reverse">
+                    <a href="javascript:void(0)" onclick="OpenSubmenuBtn(5)"><i
+                        class="fa-solid fa-ellipsis-vertical text-clr left-1.5"></i></a>
+                    <ul
+                      class="submenu-5 visible-element hidden bg-primary py-4 rounded-sm absolute mt-7">
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>My
+                            Account</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Settings</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Lock
+                            Screen</span></li></a>
+                    </ul>
+                  </div>
                 </div>
                 <div class="p-5">
                   <!-- Person -->
@@ -405,8 +658,21 @@
               <section class="bg-secondary m-1">
                 <div class="flex justify-between items-center p-5">
                   <h3 class="font-bold">Latest Projects</h3>
-                  <a href="javascript:void(0)"><i
-                      class="fa-solid fa-ellipsis-vertical text-clr"></i></a>
+                  <div class="flex flex-row-reverse">
+                    <a href="javascript:void(0)" onclick="OpenSubmenuBtn(6)"><i
+                        class="fa-solid fa-ellipsis-vertical text-clr left-1.5"></i></a>
+                    <ul
+                      class="submenu-6 visible-element hidden bg-primary py-4 rounded-sm absolute mt-7">
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>My
+                            Account</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Settings</span></li></a>
+                      <a href="#" class><li
+                          class="py-1 px-5.5 hover:bg-slate-500"><span>Lock
+                            Screen</span></li></a>
+                    </ul>
+                  </div>
                 </div>
                 <div class="p-5 overflow-auto">
                   <table class="w-full">
@@ -414,8 +680,10 @@
                       <thead>
                         <tr class="border-b-1 border-[#919ea5]">
                           <th class="p-2 tracking-wide text-left">#</th>
-                          <th class="p-2 tracking-wide text-left">Project Name</th>
-                          <th class="p-2 tracking-wide text-left">Start Date</th>
+                          <th class="p-2 tracking-wide text-left">Project
+                            Name</th>
+                          <th class="p-2 tracking-wide text-left">Start
+                            Date</th>
                           <th class="p-2 tracking-wide text-left">Due Date</th>
                           <th class="p-2 tracking-wide text-left">Status</th>
                           <th class="p-2 tracking-wide text-left">Assign</th>
@@ -492,12 +760,6 @@
 
     <script src="Asset/js/jquery-3.7.1.min.js"></script>
     <script src="Asset/js/query.js"></script>
-    <!-- <script>
-      $(document).ready(function ()
-    {
-      
-    })
-    </script> -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="Asset/js/charts.js"></script>
   </body>

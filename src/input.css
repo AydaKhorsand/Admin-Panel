@@ -14,6 +14,23 @@
     table, p {
         color: var(--p-clr);
     }
+
+    #ps1::-webkit-progress-value {
+        background-color: #ff8acc;
+    }
+    #ps1::-moz-progress-bar {
+        background-color: #ff8acc;
+    }
+    #ps2::-webkit-progress-value {
+        background-color: #10c469;
+    }
+    #ps2::-moz-progress-bar {
+        background-color: #10c469;
+    }
+
+    #sidebar-scroll {
+        scrollbar-width: thin;
+    }
 }
 
 @theme {
